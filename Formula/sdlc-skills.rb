@@ -3,8 +3,8 @@
 class SdlcSkills < Formula
   desc "Agent skills that run the software development lifecycle for AI coding agents"
   homepage "https://github.com/danipl/sdlc-skills"
-  url "https://registry.npmjs.org/sdlc-skills/-/sdlc-skills-0.5.0.tgz"
-  sha256 "bc5086701d5ed832dd5bd6bef9fa8f5efde37bc265dc50a33aeb8f9f22808674"
+  url "https://registry.npmjs.org/sdlc-skills/-/sdlc-skills-0.6.0.tgz"
+  sha256 "15361f85b51c446f0834a332bca42729226d54748b70332872b99a7eb1cba6c9"
   license "MIT"
 
   depends_on "node"
